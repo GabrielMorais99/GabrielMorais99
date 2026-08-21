@@ -6,16 +6,20 @@
 
 ---
 
-## 🚀 Sobre mim
+## 🚀 About me
 
-💻 Desenvolvedor Full Stack com mais de 7 anos de experiência  
-🔥 Foco em performance, escalabilidade e boas práticas  
-🏦 Experiência com sistemas bancários (Banco BMG)  
-⚡ Especialista em APIs, microserviços e automação de dados
+Software Developer with over 7 years of experience  
+Focus on performance, scalability, and best practices  
+Experience with banking systems  
+Specialist in APIs, microservices, and data automation  
+Full Stack profile working with .NET, C#, Angular, React, TypeScript, and SQL databases  
+Hands-on experience with cloud, DevOps, CI/CD, Docker, observability, and distributed systems  
+Strong attention to code quality, automated testing, clean architecture, and maintainable solutions  
+Building web applications, SaaS products, integrations, and user-focused digital experiences
 
 ---
 
-## 🛠️ Tecnologias
+## 🛠️ Technologies
 
 ### 🚀 Backend
 
@@ -38,19 +42,19 @@
 
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 
-### 📱 Mobile & híbrido
+### 📱 Mobile & Hybrid
 
 ![Ionic](https://img.shields.io/badge/Ionic-3880FF?style=for-the-badge&logo=ionic&logoColor=white)
 ![Capacitor](https://img.shields.io/badge/Capacitor-119EFF?style=for-the-badge&logo=capacitor&logoColor=white)
 
-### 🗄️ Banco de Dados
+### 🗄️ Databases
 
 ![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-00758F?style=for-the-badge&logo=mysql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 
-### 📨 Mensageria
+### 📨 Messaging
 
 ![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
 
@@ -63,20 +67,20 @@
 ![CI/CD](https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-### 🏛️ Arquiteturas
+### 🏛️ Architectures
 
 ![Clean Architecture](https://img.shields.io/badge/Clean%20Architecture-1C7ED6?style=for-the-badge)
-![Microsserviços](https://img.shields.io/badge/Microsserviços-5F3DC4?style=for-the-badge)
+![Microservices](https://img.shields.io/badge/Microservices-5F3DC4?style=for-the-badge)
 ![DDD](https://img.shields.io/badge/DDD-1168BD?style=for-the-badge)
 
-### 📡 Observabilidade
+### 📡 Observability
 
 ![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-000000?style=for-the-badge&logo=opentelemetry&logoColor=white)
 ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
 ![Loki](https://img.shields.io/badge/Loki-000000?style=for-the-badge&logo=grafanaloki&logoColor=white)
 ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
 
-### 🧪 Testes
+### 🧪 Testing
 
 ![xUnit](https://img.shields.io/badge/xUnit-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white)
@@ -85,7 +89,7 @@
 
 ---
 
-## 📊 Estatísticas
+## 📊 Statistics
 
 <p align="center">
   <img height="180em" alt="GitHub stats" src="https://readme-stats-fast.vercel.app/api?username=GabrielMorais99&show_icons=true&theme=tokyonight" />
@@ -94,21 +98,21 @@
 
 ---
 
-## 🚀 Projetos em destaque
+## 🚀 Featured Projects
 
-- 📌 Controle de Despesas
-- 📌 Netflix Clone (React)
-- 📌 Whatsapp Clone (Angular)
-
----
-
-## 🌐 Portfólio
-
-🔗 https://gabriel-morais99-github-io.vercel.app
+- 📌 **Expense Tracker** - Application for financial organization, data automation, and expense monitoring.
+- 📌 **Netflix Clone** - React interface focused on componentization, responsiveness, and visual experience.
+- 📌 **Whatsapp Clone** - Angular application with modular structure, real-time communication, and frontend best practices.
 
 ---
 
-## 📫 Contato
+## 🌐 Portfolio
+
+🔗 Check out my portfolio: https://gabriellacerda.netlify.app
+
+---
+
+## 📫 Contact
 
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabrieldemoraislacerda/)
 [![Email](https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gabrielmorais20101@gmail.com)
@@ -121,4 +125,4 @@
   <img src="https://media.giphy.com/media/JpLVqOg8xTY3EmoYF7/giphy.gif" width="600" alt="Work lifestyle — WordCamp Athens" />
 </p>
 
-⭐ Se curtir meus projetos, deixa uma estrela!
+
