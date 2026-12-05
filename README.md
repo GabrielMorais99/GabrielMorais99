@@ -1,7 +1,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:512BD4,100:0D8ABC&height=140&section=header&text=Gabriel%20Lacerda&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%" alt="Gabriel Lacerda" />
 
 <a href="https://github.com/GabrielMorais99">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3500&pause=1200&color=512BD4&vCenter=true&width=520&lines=Desenvolvedor+.NET+e+Angular;Belo+Horizonte+-+MG;P%C3%B3s+em+Software+Architecture+na+FIAP" alt="Desenvolvedor .NET e Angular" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3500&pause=1200&color=2F81F7&vCenter=true&width=520&lines=Desenvolvedor+.NET+e+Angular;Belo+Horizonte+-+MG;P%C3%B3s+em+Software+Architecture+na+FIAP" alt="Desenvolvedor .NET e Angular" />
 </a>
 
 Desenvolvedor .NET em Belo Horizonte. Trabalho há mais de 7 anos com backend em C#
